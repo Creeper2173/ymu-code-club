@@ -1,0 +1,42 @@
+云南民族大学 · 程序设计兴趣小组
+YMU Code Club  /  第一版素材说明
+
+本站是展示用原型。示例姓名、程序、算法、照片与视频仅用于展示版式和交互。
+素材中的人物、地点、比赛与奖杯均不代表小组实际经历或获奖情况。
+
+01  原创视觉与程序
+
+橙色复古电脑、键盘、鼠标与贴纸通过 Blender / Cycles 建模渲染。
+31 张 WebP 包含主画面和 30 个转场角度，屏幕像素图案、文字和扫描线由 Canvas 绘制。
+方格纸、图标、涂鸦、文件夹和胶卷由本项目的 CSS、SVG、Canvas 和纹理组成。
+像素画板、分形花园、字符暗房和寻路演示均为本版提供的可运行示例。
+
+02  占位照片与短片
+
+以下照片来自 Unsplash，制作时进行了缩放、颜色调整和格式转换。
+原图地址按本地 images/photos/ 文件名对应列出。
+Unsplash License  https://unsplash.com/license
+
+workshop.webp   https://images.unsplash.com/photo-1519389950473-47ba0277781c
+sprint.webp   https://images.unsplash.com/photo-1504384308090-c894fdcc538d
+stage.webp   https://images.unsplash.com/photo-1540575467063-178a50c2df87
+pair.webp   https://images.unsplash.com/photo-1516321318423-f06f85e504b3
+notes.webp   https://images.unsplash.com/photo-1517048676732-d65bc937f952
+code.webp   https://images.unsplash.com/photo-1542831371-29b0f74f9713
+award.webp   https://images.unsplash.com/photo-1578269174936-2709b6aeb913
+group.webp   https://images.unsplash.com/photo-1522071820081-009f0129c71c
+talk.webp   https://images.unsplash.com/photo-1517245386807-bb43f82c33c4
+
+video/club.mp4 为本项目以其中六张照片、文字和图形剪辑的 16 秒无声示意短片。
+片中不含音乐。界面音效由浏览器在开启音效后合成。
+
+03  字体
+
+Club SC 是本地 Noto Sans SC 可变字体的网页子集。
+Archivo Black、Caveat 和 DM Mono 使用 Google Fonts 仓库中的原始字体制作子集。
+各字体的 SIL Open Font License 及版权声明随文件保存在 fonts/ 下。
+
+https://github.com/google/fonts/tree/main/ofl/notosanssc
+https://github.com/google/fonts/tree/main/ofl/archivoblack
+https://github.com/google/fonts/tree/main/ofl/caveat
+https://github.com/google/fonts/tree/main/ofl/dmmono

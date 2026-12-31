@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f7ee">
+  <meta name="description" content="云南民族大学澜沧江-湄公河国际职业学院计算机科学与技术专业程序设计兴趣小组。浏览成员作品，动手体验算法，翻阅活动与比赛影像。">
+  <title>程序设计兴趣小组 · 云南民族大学</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="./images/crt/00.webp">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./site.js"></script>
+</head>
+<body>
+  <svg class="symbols" width="0" height="0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="bug" viewBox="0 0 40 32"><path fill-rule="evenodd" d="M7 0h4v4H7zm22 0h4v4h-4zM11 4h4v4h10V4h4v4h4v4h4v4h3v10h-4v-6h-3v7h-6v-4H13v4H7v-7H4v6H0V16h3v-4h4V8h4zm0 9v5h5v-5zm13 0v5h5v-5zM3 27h8v4H3zm26 0h8v4h-8z"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+      <symbol id="up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+      <symbol id="play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M6 4.8c0-1.15 1.3-1.86 2.26-1.24l11.48 7.2a1.46 1.46 0 0 1 0 2.48l-11.48 7.2A1.47 1.47 0 0 1 6 19.2Z"/></symbol>
+      <symbol id="pause" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M5 4h5v16H5zM14 4h5v16h-5z"/></symbol>
+      <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+      <symbol id="refresh" viewBox="0 0 24 24"><path d="M3.5 11a8.5 8.5 0 1 1 2 6.4M3.5 4v7h7"/></symbol>
+      <symbol id="code" viewBox="0 0 24 24"><path d="m6.5 6.5-5 5.5 5 5.5m11-11 5 5.5-5 5.5M14.5 3l-5 18"/></symbol>
+      <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v14m-5-5 5 5 5-5M3 16v5h18v-5"/></symbol>
+      <symbol id="step" viewBox="0 0 24 24"><path d="M19 4v16"/><path fill="currentColor" stroke="none" d="M4 4v16l12-8z"/></symbol>
+      <symbol id="shuffle" viewBox="0 0 24 24"><path d="M3 5h3c5 0 7 14 12 14h3m-4-4 4 4-4 4M3 19h3c2 0 3-2 4-4m4-6c1-2 2-4 4-4h3m-4-4 4 4-4 4"/></symbol>
+      <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M3 15V5a2 2 0 0 1 2-2h10"/></symbol>
+      <symbol id="spark" viewBox="0 0 40 40"><path fill="currentColor" stroke="none" d="M17 0h6v12.7L32 4l4 4-8.7 9H40v6H27.3l8.7 9-4 4-9-8.7V40h-6V27.3L8 36l-4-4 8.7-9H0v-6h12.7L4 8l4-4 9 8.7z"/></symbol>
+    </defs>
+  </svg>
+  <a class="skip" href="#works">跳至作品展示</a>
+  <header id="topbar" class="topbar">
+    <div class="nav-inner">
+      <a href="#home" class="brand" aria-label="YMU Code Club 首页">
+        <svg class="brand-mark" aria-hidden="true"><use href="#bug"/></svg><span>YMU Code Club</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航" id="main-nav">
+        <a href="#home" aria-current="page">首页</a>
+        <a href="#works">作品展示</a>
+        <a href="#lab">算法实验室</a>
+        <a href="#gallery">活动影像</a>
+        <a href="#about" class="nav-mobile-about">关于我们</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" id="sound" class="sound" aria-label="界面音效" aria-pressed="false">
+          <span aria-hidden="true" class="wave"><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="sound-label">音效<span id="sound-value">关</span></span>
+        </button>
+        <a href="#about" class="nav-about">关于我们 <svg class="icon"><use href="#up-right"/></svg></a>
+        <button type="button" id="menu" class="menu" aria-controls="main-nav" aria-expanded="false" aria-label="打开导航"><span></span><span></span></button>
+      </div>
+    </div>
+    <div id="reading" class="reading"></div>
+  </header>
+  <main>
+    <div id="home" class="prologue">
+      <section class="opening grid-paper" aria-labelledby="club-name">
+        <div class="hero-body layout">
+          <div class="hero-copy">
+            <div class="institution arrive" style="--order:0"><i></i><b>云南民族大学</b><span lang="en">YUNNAN MINZU UNIVERSITY</span></div>
+            <h1 id="club-name" aria-label="程序设计兴趣小组">
+              <span class="title-row"><span class="arrive" style="--order:1">程序设计</span><svg class="blast" viewBox="0 0 110 108" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M51 9q4 15 4 84" stroke-width="10"/><path d="M10 52q34 2 86-1" stroke-width="10"/><path d="M20 22q24 21 65 63" stroke-width="10"/><path d="M22 83q40-41 63-63" stroke-width="10"/></g></svg></span>
+              <span class="title-row"><span class="arrive" style="--order:2">兴趣小组</span><svg class="underline" viewBox="0 0 470 43" preserveAspectRatio="none" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="7.5" d="M8 31Q160 1 453 13C380 13 254 20 186 34"/></svg></span>
+            </h1>
+            <p class="college arrive" style="--order:3"><span>澜沧江-湄公河国际职业学院</span><i></i><span>计算机科学与技术专业</span></p>
+            <div class="hero-actions arrive" style="--order:4">
+              <a class="pill primary" href="#works">探索作品 <svg class="icon down"><use href="#arrow"/></svg></a>
+              <button class="reel-link" type="button" data-reel><span class="play-ring"><svg class="icon"><use href="#play"/></svg></span><span>播放短片</span></button>
+            </div>
+          </div>
+          <div class="visual">
+            <div class="terminal-in">
+              <button type="button" id="terminal" class="terminal" aria-label="和小组的像素伙伴互动，点击切换屏幕彩蛋">
+                <img id="plate" src="./images/crt/00.webp" width="1800" height="1620" alt="一台带着笑脸贴纸的橙色复古电脑，旁边放着机械键盘和鼠标" fetchpriority="high" draggable="false">
+                <canvas id="phosphor" width="520" height="384" aria-hidden="true"></canvas>
+              </button>
+              <span id="screen-announcement" class="sr-only" role="status"></span>
+            </div>
+            <div class="annotations" aria-hidden="true">
+              <div class="click-note" data-depth="12"><span>Click me!</span><svg viewBox="0 0 137 102"><path d="M121 7c11 37-32 53-46 38C53 21 108 10 96 46 86 74 52 84 8 76m19-15L6 76l19 17"/></svg></div>
+              <svg class="sketch rays" data-depth="-6" viewBox="0 0 75 72"><path d="M65 37 55 7M42 48 14 20m20 44L6 60"/></svg>
+              <svg class="sketch twinkle" data-depth="16" viewBox="0 0 97 105"><path d="M58 12Q53 48 19 55q32 0 37 40 3-38 33-43-28-1-31-40ZM16 6q0 16-13 18 13 0 13 14 0-13 12-15Q17 22 16 6Z"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="ticker" aria-hidden="true"><div class="ticker-strip"></div></div>
+      </section>
+    </div>
+
+    <section id="works" class="works chapter" aria-labelledby="works-heading">
+      <div class="layout">
+        <div class="chapter-header" data-reveal>
+          <div><div class="section-code"><span>01</span> SELECTED WORKS</div><h2 id="works-heading">作品展示<span class="terminal-caret" aria-hidden="true">_</span></h2></div>
+          <p><span id="works-intro">可以直接运行的小程序</span><span class="edition">示例作品</span></p>
+        </div>
+        <div class="work-desk" id="work-desk" data-reveal></div>
+      </div>
+    </section>
+
+    <section id="lab" class="lab chapter grid-paper" aria-labelledby="lab-heading">
+      <div class="layout">
+        <div class="chapter-header" data-reveal>
+          <div><div class="section-code"><span>02</span> ALGORITHM LAB</div><h2 id="lab-heading">算法实验室</h2></div>
+          <p>画一道墙，看看三种算法怎么绕过去。</p>
+        </div>
+        <div id="path-lab" class="path-lab" data-reveal></div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery chapter" aria-labelledby="gallery-heading">
+      <div class="layout">
+        <div class="chapter-header" data-reveal>
+          <div><div class="section-code"><span>03</span> CLUB ARCHIVE</div><h2 id="gallery-heading">活动影像</h2></div>
+          <p class="sample-caption">照片与短片为示意素材，非小组实录。</p>
+        </div>
+        <div id="archive" data-reveal></div>
+      </div>
+    </section>
+    <section id="about" class="about chapter grid-paper" aria-labelledby="about-heading">
+      <div class="layout about-layout" data-reveal>
+        <div>
+          <div class="section-code"><span>04</span> ABOUT US</div>
+          <h2 id="about-heading">关于我们</h2>
+          <p>我们是云南民族大学程序设计兴趣小组，来自澜沧江-湄公河国际职业学院计算机科学与技术专业。</p>
+          <p>同一道题，常常能写出几种解法。我们把程序放在这里，和你分享一段代码从草稿到运行的过程，也记录一起讨论、参赛和做作品的日子。</p>
+          <div id="members"></div>
+          <a class="pill primary" href="#home">回到首页 <svg class="icon up"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="snapshot">
+          <button type="button" class="group-print" aria-label="放大小组生活照片">
+            <span class="tape"></span>
+            <img width="1700" height="1134" alt="" loading="lazy">
+            <span class="print-note"><span>YMU Code Club</span><small>小组生活 · 示意图</small></span>
+            <span class="sticker" aria-hidden="true"><svg viewBox="0 0 40 32"><use href="#bug"/></svg></span>
+          </button>
+          <svg class="photo-doodle" viewBox="0 0 75 72" aria-hidden="true"><path d="M8 37 18 7m13 41 28-28M39 64l28-4"/></svg>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="layout footer-inner">
+    <a href="#home" class="brand"><svg class="brand-mark" aria-hidden="true"><use href="#bug"/></svg><span>YMU Code Club</span></a>
+    <button type="button" id="motion" aria-pressed="false">减少动态效果 <span>关</span></button>
+    <span class="foot-school">云南民族大学 · 程序设计兴趣小组</span>
+  </div></footer>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-head"><div id="viewer-title"></div><button type="button" class="round close" aria-label="关闭" autofocus><svg class="icon"><use href="#cross"/></svg></button></div>
+    <div class="viewer-body"></div>
+  </dialog>
+  <noscript>请开启 JavaScript 来运行作品和算法演示。</noscript>
+</body>
+</html>
